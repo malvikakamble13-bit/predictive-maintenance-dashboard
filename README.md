@@ -1,4 +1,3 @@
-# predictive-maintenance-dashboard
 # Predictive Maintenance Dashboard with Real-Time Alerts
 
 End-to-end predictive maintenance for industrial equipment: streaming sensor data (Kafka) → feature
